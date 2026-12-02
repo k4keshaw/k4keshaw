@@ -1,18 +1,18 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="banner-dark-hdr.svg">
-  <source media="(prefers-color-scheme: light)" srcset="banner-light-hdr.svg">
-  <img src="banner-light-hdr.svg" alt="Keshaw Singh. I make ideas move." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="banner-dark-bulb.svg">
+  <source media="(prefers-color-scheme: light)" srcset="banner-light-bulb.svg">
+  <img src="banner-light-bulb.svg" alt="Keshaw Singh. I make ideas move." width="100%">
 </picture>
 
 ### Hi, I'm Keshaw 👋
 
-I've spent 10,000+ hours moving pixels: 21 feature film credits in VFX and compositing, four and a half years of motion design at [Supra](https://supra.com/), and now I manage design and visual communication for video at [neo.work](https://neo.work/).
+I've spent 10,000+ hours moving pixels: 21 feature film credits in VFX and compositing, four and a half years of motion design at <a href="https://supra.com/"><img src="link-supra.svg" alt="Supra" height="18"></a>, and now I manage design and visual communication for video at <a href="https://neo.work/"><img src="link-neo-work.svg" alt="neo.work" height="18"></a>.
 
 I write code when the tool I need doesn't exist yet. Usually that means motion tools, AI-assisted creative pipelines, and product prototypes I design and build myself.
 
 ### What I'm building
 
-At [neo.work](https://neo.work/) I build the creative team's in-house tools under [@neo-creative-lab](https://github.com/neo-creative-lab).
+At <a href="https://neo.work/"><img src="link-neo-work.svg" alt="neo.work" height="18"></a> I build the creative team's in-house tools under <a href="https://github.com/neo-creative-lab"><img src="link-neo-lab.svg" alt="@neo-creative-lab" height="18"></a>.
 
 **Zero Take: product demo videos**
 

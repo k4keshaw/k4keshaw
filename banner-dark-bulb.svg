@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Keshaw Singh. I make ideas move.">
+  <defs>
+    <clipPath id="ph"><rect x="379" y="232" width="3" height="26"/><path d="M372 225h17l-8.5 9z"/></clipPath>
+    <clipPath id="bulb"><text x="571" y="205" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="30" textLength="70" lengthAdjust="spacingAndGlyphs">ideas</text></clipPath>
+  </defs>
+  <rect width="1200" height="300" fill="#0d1117"/>
+  <text x="600" y="150" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="700" font-size="80" letter-spacing="-3" fill="#f0f0f0">Keshaw Singh</text>
+  <text x="475" y="205" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="30" textLength="88" lengthAdjust="spacingAndGlyphs" fill="#8b949e">I make</text>
+  <text x="571" y="205" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="30" textLength="70" lengthAdjust="spacingAndGlyphs" fill="#8b949e">ideas</text>
+  <text x="649" y="205" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="30" textLength="76" lengthAdjust="spacingAndGlyphs" fill="#8b949e">move.</text>
+  <g clip-path="url(#bulb)"><animate attributeName="opacity" values="0;0;1;0.2;1;0.4;1;1;0" keyTimes="0;0.1;0.13;0.16;0.19;0.22;0.26;0.85;1" dur="5s" repeatCount="indefinite"/><image x="560" y="170" width="92" height="45" preserveAspectRatio="none" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABEAIAAADA54+dAAAABGNJQ1AJEAABTSMj/gAAAA9JREFUeJxjeJZ2c9Y6EQAOCwOCalFsxgAAAABJRU5ErkJggg==" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABEAIAAADA54+dAAAABGNJQ1AJEAABTSMj/gAAAA9JREFUeJxjeJZ2c9Y6EQAOCwOCalFsxgAAAABJRU5ErkJggg=="/></g>
+  <line x1="380" y1="245" x2="820" y2="245" stroke="#30363d" stroke-width="2"/>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;440 0" dur="6s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="1;1;0.15;0.15;1" keyTimes="0;0.45;0.5;0.95;1" dur="1.2s" repeatCount="indefinite"/>
+    <g clip-path="url(#ph)">
+      <rect x="370" y="224" width="22" height="36" fill="#5b6bff"/>
+      <image x="370" y="224" width="22" height="36" preserveAspectRatio="none" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABEAIAAADA54+dAAAABGNJQ1AJEAABTSMj/gAAAA9JREFUeJxjWJa2TuRZGgALDwMbe9QfrwAAAABJRU5ErkJggg==" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABEAIAAADA54+dAAAABGNJQ1AJEAABTSMj/gAAAA9JREFUeJxjWJa2TuRZGgALDwMbe9QfrwAAAABJRU5ErkJggg=="/>
+    </g>
+  </g>
+</svg>
