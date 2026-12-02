@@ -2,7 +2,7 @@
 
 ### Hi, I'm Keshaw 👋
 
-I've spent 10,000+ hours moving pixels: 21 feature film credits in VFX and compositing, four and a half years of motion design at [Supra](https://supra.com/), and now I lead video at [neo.work](https://neo.work/).
+I've spent 10,000+ hours moving pixels: 21 feature film credits in VFX and compositing, four and a half years of motion design at [Supra](https://supra.com/), and now I manage design and visual communication for video at [neo.work](https://neo.work/).
 
 I write code when the tool I need doesn't exist yet. Usually that means motion tools, AI-assisted creative pipelines, and product prototypes I design and build myself.
 
@@ -17,18 +17,38 @@ I write code when the tool I need doesn't exist yet. Usually that means motion t
 | [Finflow dashboard](https://github.com/k4keshaw/Fintech_Stablecoin_product_dashboard_design) | Stablecoin treasury dashboard: balances, payments, convert | TypeScript | [Open ↗](https://stablecoinproductdashboarddesign.vercel.app) |
 | [Fireflies agenda](https://github.com/k4keshaw/Fireflies_meeting_agenda) | Live progression line concept for an AI meeting assistant | TypeScript | [Open ↗](https://firefliesmeetingagenda.vercel.app) |
 
-### At Neo
+### At neo.work
 
-At [neo.work](https://neo.work/) I build the Neo Creative team's in-house creative tools under [@neo-creative-lab](https://github.com/neo-creative-lab):
+I manage design and visual communication for video at [neo.work](https://neo.work/), and I build the creative team's in-house tools under [@neo-creative-lab](https://github.com/neo-creative-lab).
 
-- **Zero Take**: product demo videos
+**Zero Take: product demo videos**
+
+- **Zero Take**: record, edit and export cursor walkthrough videos of any web app
 - **Zero Editor**: short-form video editing
-- **Rough Cut**: voiceover scripting
-- **Zero Brain**: AI writing
-- **Zero Radar**: creative research
-- **Replica**: social video
+- **Zero Take Cloud**: the desktop launcher for the Zero Take apps
+- **.take format**: one file format shared by the web app, desktop app and Mac recorder
+- **Adobe Pipeline**: an After Effects tools pane, starting with Claude to AE import
 - **Digital Mascots**: animated characters
-- **Creative Bots**: AI-assisted building
+
+**Video production**
+
+- **UGC Engine**: a node-canvas desktop app for UGC videos
+- **Script to Video**: turns a script into scenes and storyboards on a node canvas
+- **Rough Cut**: voiceover scripting
+- **Replica**: turns one viral reel into many variations
+- **Video Editor**: a desktop editor with a multi-track Remotion timeline
+
+**Research and AI**
+
+- **Zero Radar**: competitor ads, campaigns and creative trends in one place
+- **Zero Brain**: an AI writing engine with context and memory
+- **Zero Clone**: copies a website's design system for creative work
+- **Creative Bots**: a Mac app with a mini AI team (Design, Tech, QA and Admin) that builds software with you
+
+**For the team**
+
+- **Creative for Teams**: a Microsoft Teams app for the creative team
+- **Project Creator**: standard project folders in one click
 
 ### Where the code started
 
