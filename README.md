@@ -1,4 +1,8 @@
-<img src="banner.svg" alt="Keshaw Singh: motion, VFX and code" width="100%">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="banner-light.svg">
+  <img src="banner-light.svg" alt="Keshaw Singh. I make ideas move." width="100%">
+</picture>
 
 ### Hi, I'm Keshaw 👋
 

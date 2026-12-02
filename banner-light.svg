@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Keshaw Singh. I make ideas move.">
+  <rect width="1200" height="300" fill="#ffffff"/>
+  <text x="600" y="150" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="700" font-size="80" letter-spacing="-3" fill="#111111">Keshaw Singh</text>
+  <text x="600" y="205" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="30" fill="#777777">I make ideas move.</text>
+  <line x1="380" y1="245" x2="820" y2="245" stroke="#e6e6e6" stroke-width="2"/>
+  <g fill="#2b3bff">
+    <animateTransform attributeName="transform" type="translate" values="0 0;440 0" dur="6s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="1;1;0.15;0.15;1" keyTimes="0;0.45;0.5;0.95;1" dur="1.2s" repeatCount="indefinite"/>
+    <rect x="379" y="232" width="3" height="26"/>
+    <path d="M372 225h17l-8.5 9z"/>
+  </g>
+</svg>
