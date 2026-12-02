@@ -8,18 +8,7 @@ I write code when the tool I need doesn't exist yet. Usually that means motion t
 
 ### What I'm building
 
-| Project | What it is | Stack | Live |
-|---|---|---|---|
-| [dot-motion-tool](https://github.com/k4keshaw/dot-motion-tool) | Browser tool for dot-matrix motion graphics: noise patterns, grid, speed and dot controls | JavaScript | [Open ↗](https://dot-motion-tool.vercel.app) |
-| [Morphic Studio](https://github.com/k4keshaw/Morphic_studio_mvp) | MVP for an AI-assisted motion studio | TypeScript | |
-| [Claude Reply Suggester](https://github.com/k4keshaw/xyz-reply-app) | Type `/` in an X or LinkedIn comment box to get AI reply suggestions | HTML, Claude API | [Open ↗](https://xyz-reply-app.vercel.app) |
-| [Relay Web3 wallet](https://github.com/k4keshaw/WalletDesign) | Web3 + Web2 payments app, designed and built as a working prototype | TypeScript | [Open ↗](https://wallet-design-alpha.vercel.app) |
-| [Finflow dashboard](https://github.com/k4keshaw/Fintech_Stablecoin_product_dashboard_design) | Stablecoin treasury dashboard: balances, payments, convert | TypeScript | [Open ↗](https://stablecoinproductdashboarddesign.vercel.app) |
-| [Fireflies agenda](https://github.com/k4keshaw/Fireflies_meeting_agenda) | Live progression line concept for an AI meeting assistant | TypeScript | [Open ↗](https://firefliesmeetingagenda.vercel.app) |
-
-### At neo.work
-
-I manage design and visual communication for video at [neo.work](https://neo.work/), and I build the creative team's in-house tools under [@neo-creative-lab](https://github.com/neo-creative-lab).
+At [neo.work](https://neo.work/) I build the creative team's in-house tools under [@neo-creative-lab](https://github.com/neo-creative-lab).
 
 **Zero Take: product demo videos**
 
@@ -49,6 +38,15 @@ I manage design and visual communication for video at [neo.work](https://neo.wor
 
 - **Creative for Teams**: a Microsoft Teams app for the creative team
 - **Project Creator**: standard project folders in one click
+
+### Earlier projects
+
+- **[dot-motion-tool](https://github.com/k4keshaw/dot-motion-tool)**: browser tool for dot-matrix motion graphics ([open ↗](https://dot-motion-tool.vercel.app))
+- **[Morphic Studio](https://github.com/k4keshaw/Morphic_studio_mvp)**: MVP for an AI-assisted motion studio
+- **[Claude Reply Suggester](https://github.com/k4keshaw/xyz-reply-app)**: type `/` in an X or LinkedIn comment box to get AI reply suggestions ([open ↗](https://xyz-reply-app.vercel.app))
+- **[Relay Web3 wallet](https://github.com/k4keshaw/WalletDesign)**: Web3 + Web2 payments app, designed and built as a working prototype ([open ↗](https://wallet-design-alpha.vercel.app))
+- **[Finflow dashboard](https://github.com/k4keshaw/Fintech_Stablecoin_product_dashboard_design)**: stablecoin treasury dashboard for balances, payments and convert ([open ↗](https://stablecoinproductdashboarddesign.vercel.app))
+- **[Fireflies agenda](https://github.com/k4keshaw/Fireflies_meeting_agenda)**: live progression line concept for an AI meeting assistant ([open ↗](https://firefliesmeetingagenda.vercel.app))
 
 ### Where the code started
 
