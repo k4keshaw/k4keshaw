@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Keshaw Singh. I make ideas move.">
+  <defs>
+    <clipPath id="word"><text x="100" y="205" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="30" textLength="70" lengthAdjust="spacingAndGlyphs">ideas</text></clipPath>
+    <clipPath id="pen"><rect x="90" y="160" width="100" height="64"/></clipPath>
+  </defs>
+  <rect width="1200" height="300" fill="#0d1117"/>
+  <text x="2" y="150" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="700" font-size="80" letter-spacing="-3" fill="#f0f0f0">Keshaw Singh</text>
+  <text x="4" y="205" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="30" textLength="88" lengthAdjust="spacingAndGlyphs" fill="#8b949e">I make</text>
+  <text x="100" y="205" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="30" textLength="70" lengthAdjust="spacingAndGlyphs" fill="#8b949e">ideas</text>
+  <text x="178" y="205" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="30" textLength="76" lengthAdjust="spacingAndGlyphs" fill="#8b949e">move.</text>
+  <g clip-path="url(#pen)">
+    <g clip-path="url(#word)">
+      <rect x="90" y="160" width="100" height="64" fill="#ffffff"/>
+      <image x="90" y="160" width="100" height="64" preserveAspectRatio="none" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABEAIAAADA54+dAAAABGNJQ1AJEAABTSMj/gAAAAtJREFUeJxj+A8GABTyBfukDXxeAAAAAElFTkSuQmCC" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABEAIAAADA54+dAAAABGNJQ1AJEAABTSMj/gAAAAtJREFUeJxj+A8GABTyBfukDXxeAAAAAElFTkSuQmCC"/>
+    </g>
+  </g>
+</svg>
