@@ -1,12 +1,12 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="banner-dark-bulb.svg">
-  <source media="(prefers-color-scheme: light)" srcset="banner-light-bulb.svg">
-  <img src="banner-light-bulb.svg" alt="Keshaw Singh. I make ideas move." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="banner-dark-script.svg">
+  <source media="(prefers-color-scheme: light)" srcset="banner-light-script.svg">
+  <img src="banner-light-script.svg" alt="Keshaw Singh. I make ideas move." width="100%">
 </picture>
 
 ### Hi, I'm Keshaw 👋
 
-I've spent 10,000+ hours moving pixels: 21 feature film credits in VFX and compositing, four and a half years of motion design at <a href="https://supra.com/"><img src="link-supra.svg" alt="Supra" height="18"></a>, and now I manage design and visual communication for video at <a href="https://neo.work/"><img src="link-neo-work.svg" alt="neo.work" height="18"></a>.
+I've spent 10,000+ hours moving pixels: 21 feature film credits in VFX and compositing, four and a half years of motion design at <a href="https://supra.com/"><img src="link-supra-red.svg" alt="Supra" height="18"></a>, and now I manage design and visual communication for video at <a href="https://neo.work/"><img src="link-neo-work.svg" alt="neo.work" height="18"></a>.
 
 I write code when the tool I need doesn't exist yet. Usually that means motion tools, AI-assisted creative pipelines, and product prototypes I design and build myself.
 
