@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="banner-light.svg">
-  <img src="banner-light.svg" alt="Keshaw Singh. I make ideas move." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="banner-dark-hdr.svg">
+  <source media="(prefers-color-scheme: light)" srcset="banner-light-hdr.svg">
+  <img src="banner-light-hdr.svg" alt="Keshaw Singh. I make ideas move." width="100%">
 </picture>
 
 ### Hi, I'm Keshaw 👋
