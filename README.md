@@ -1,10 +1,8 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="banner-dark-left.svg">
-  <source media="(prefers-color-scheme: light)" srcset="banner-light-left.svg">
-  <img src="banner-light-left.svg" alt="Keshaw Singh. I make ideas move." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="banner-dark-noname.svg">
+  <source media="(prefers-color-scheme: light)" srcset="banner-light-noname.svg">
+  <img src="banner-light-noname.svg" alt="I make ideas move." width="100%">
 </picture>
-
-### Hi, I'm Keshaw 👋
 
 I'm a creative problem solver. I make image and video that sells, and build the systems that make it better.
 
